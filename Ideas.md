@@ -1,2 +1,4 @@
 - extensible editor
 - Themes (css customization)
+- export to Markdown
+- Chrome/Firefox extension to import a PCM from a web page

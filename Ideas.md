@@ -1,1 +1,2 @@
 - extensible editor
+- Themes (css customization)

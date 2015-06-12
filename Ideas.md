@@ -7,3 +7,4 @@
 - Twitter export (Title, link to opencompare and optional screenshot)
 - Import from DBpedia (http://wiki.dbpedia.org/)
 - Live collaboration edit
+- Authentication (OpenID)

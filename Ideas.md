@@ -8,3 +8,5 @@
 - Import from DBpedia (http://wiki.dbpedia.org/)
 - Live collaboration edit
 - Authentication (OpenID)
+- Customize visualization of cells (e.g. Yes -> green or icon)
+ - wedding proposal in "ASCII art" in a matrix

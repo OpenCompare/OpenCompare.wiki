@@ -6,3 +6,4 @@
 - Chrome/Firefox extension to import a PCM from a web page
 - Twitter export (Title, link to opencompare and optional screenshot)
 - Import from DBpedia (http://wiki.dbpedia.org/)
+- Live collaboration edit

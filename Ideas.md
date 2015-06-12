@@ -1,3 +1,5 @@
+**You have a crazy idea to improve OpenCompare? Write it down here !**
+
 - extensible editor
 - Themes (css customization)
 - export to Markdown

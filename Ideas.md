@@ -10,3 +10,5 @@
 - Authentication (OpenID)
 - Customize visualization of cells (e.g. Yes -> green or icon)
  - wedding proposal in "ASCII art" in a matrix
+- fork a PCM
+- versionning

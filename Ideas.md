@@ -12,3 +12,4 @@
  - wedding proposal in "ASCII art" in a matrix
 - fork a PCM
 - versionning
+- search matrices on Wikipedia directly on OpenCompare (kind of autocomplete when importing)

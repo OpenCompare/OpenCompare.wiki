@@ -3,6 +3,7 @@
 - extensible editor
 - Themes (css customization)
 - export to Markdown
+ - http://lorefnon.me/plain-text-table/
 - Chrome/Firefox extension to import a PCM from a web page
 - Twitter export (Title, link to opencompare and optional screenshot)
 - Import from DBpedia (http://wiki.dbpedia.org/)

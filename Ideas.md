@@ -13,3 +13,4 @@
 - fork a PCM
 - versionning
 - search matrices on Wikipedia directly on OpenCompare (kind of autocomplete when importing)
+- Export what you see after filtering

@@ -19,3 +19,4 @@
 - Status of the PCM (incomplete)
 - Feature request on the value of a cell or set of cells
 - Page or playlist that groups a set of PCMs together
+- Option to generate templates just with content (example: yes generate {{yes}})

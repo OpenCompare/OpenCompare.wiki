@@ -16,3 +16,6 @@
 - search matrices on Wikipedia directly on OpenCompare (kind of autocomplete when importing)
 - Export what you see after filtering
 - Keep rowpsan/colspan during import and export
+- Status of the PCM (incomplete)
+- Feature request on the value of a cell or set of cells
+- Page or playlist that groups a set of PCMs together

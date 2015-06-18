@@ -20,3 +20,5 @@
 - Feature request on the value of a cell or set of cells
 - Page or playlist that groups a set of PCMs together
 - Option to generate templates just with content (example: yes generate {{yes}})
+- Syncrhonization with imported URl
+- Filters and other parameters in the URL to access a PCM with a particular presentation

@@ -22,3 +22,4 @@
 - Option to generate templates just with content (example: yes generate {{yes}})
 - Syncrhonization with imported URl
 - Filters and other parameters in the URL to access a PCM with a particular presentation
+- Dynamic information extracted from external sources (e.g. price from BestBuy)

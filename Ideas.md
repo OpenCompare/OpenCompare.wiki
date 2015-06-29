@@ -23,3 +23,5 @@
 - Syncrhonization with imported URl
 - Filters and other parameters in the URL to access a PCM with a particular presentation
 - Dynamic information extracted from external sources (e.g. price from BestBuy)
+- Show diff before saving
+- Agent Smith: a program to find and integrate matrices in the system :D !

@@ -5,8 +5,8 @@
 - export to Markdown
  - http://lorefnon.me/plain-text-table/
 - Chrome/Firefox extension to import a PCM from a web page
-- Twitter export (Title, link to opencompare and optional screenshot)
-- Import from DBpedia (http://wiki.dbpedia.org/)
+- Twitter export (Title, link to opencompare and optional screenshot) **DONE**
+- Import from DBpedia (http://wiki.dbpedia.org/) or wikidata
 - Live collaboration edit
 - Authentication (OpenID)
 - Customize visualization of cells (e.g. Yes -> green or icon)
@@ -20,7 +20,7 @@
 - Feature request on the value of a cell or set of cells
 - Page or playlist that groups a set of PCMs together
 - Option to generate templates just with content (example: yes generate {{yes}})
-- Syncrhonization with imported URl
+- Syncrhonization with imported URL
 - Filters and other parameters in the URL to access a PCM with a particular presentation
 - Dynamic information extracted from external sources (e.g. price from BestBuy)
 - Show diff before saving

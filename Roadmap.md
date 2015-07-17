@@ -4,13 +4,12 @@
   - embedded editor
  - v0.5
   - html import/export
-  - chrome & firefox extension
-  - migration of play-app to scala
-  - simpler design & interactivity
-   - clear messages
-   - icons instead of text
-   - buttons to download, copy & paste, etc.
-  - login
-  - autocomplete on search bar
+  - chrome (& firefox) extension
  - v0.6
+  - migration of play-app to scala
   - synchronization with Wikipedia
+  - simpler design & interactivity
+    - clear messages
+    - icons instead of text
+    - buttons to download, copy & paste, etc.
+  - login

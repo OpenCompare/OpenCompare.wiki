@@ -1,0 +1,25 @@
+PCM Editor (We're working on this page)
+============
+
+# Welcome
+
+Welcome to the PCMEditor, this project is part of OpenCompare.org and aims to offer a tool for exploiting and editing product comparison matrices.
+
+# Help !
+
+We're always looking for help from contributors, as user by reporting issues or as developers by fixing bug or adding new features.
+
+# Using PCMEditor
+
+PCMEditor has begun as part of OpenCompare project, but it's now a complete independent angular library. To use it, just download PCMEditor.js and PCMEditor.css and add it to your angular project. Now include PCMEditor as a dependency in your app.
+```
+var app = angular.module('app', ['PCMEditor']);
+```
+
+## Dependencies
+The editor is based on ui-grid, to learn more about it, go to http://ui-grid.info/
+
+# Developer
+
+If you want to help contributing to PCMEditor, it is advisable to know first how ui-grid is working. 
+ 

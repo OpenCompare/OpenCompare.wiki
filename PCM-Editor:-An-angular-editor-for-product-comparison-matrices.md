@@ -16,10 +16,48 @@ PCMEditor has begun as part of OpenCompare project, but it's now a complete inde
 var app = angular.module('app', ['PCMEditor']);
 ```
 
-## Dependencies
+### Dependencies
 The editor is based on ui-grid, to learn more about it, go to http://ui-grid.info/
 
 # Developer
 
 If you want to help contributing to PCMEditor, it is advisable to know first how ui-grid is working. 
  
+### Project structure
+
+   ```
+    /editor
+      /core
+        /controllers
+          /CommandsCtrl.js
+          /CreatorCtrl.js
+          /EditorCtrl.js
+          /FeatureGroupCtrl.js
+          /FiltersCtrl.js
+          /GridCtrl.js
+          /ShareCtrl.js
+          /ToolbarCtrl.js
+          /TypesCtrl.js
+          /CommandsCtrl.js
+        /directives
+          /creator.js
+          /embeddedEditor.js
+          /featureGroup.js
+          /toolbar.js
+        /services
+          /editorOptions.js
+          /editorUtil.js
+          /expandEditorService.js
+          /featureGroupService.js
+          /sortFeaturesService.js
+          /typeService.js
+        /stylesheets
+          /editor.css
+      /features
+        /charts
+        /configurator
+        /embed
+        /importexport
+      /templates
+
+    ```

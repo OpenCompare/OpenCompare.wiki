@@ -70,6 +70,6 @@ Core contains lot of controllers, in fact there is a main controller, who is act
 
 ### Roadmap
 
-1 - Make an independent project with PCMEditor
-2 - Automate minification in one single file (html templates included)
-3 - Improve feature groups experience 
+1. Make an independent project with PCMEditor
+2. Automate minification in one single file (html templates included)
+3. Improve feature groups experience 

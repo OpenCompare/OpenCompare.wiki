@@ -26,7 +26,7 @@ If you want to help contributing to PCMEditor, it is advisable to know first how
  
 ### Project structure
 
-   ```
+```
     /editor
       /core
         /controllers
@@ -60,7 +60,7 @@ If you want to help contributing to PCMEditor, it is advisable to know first how
         /embed
         /importexport
       /templates
-    ```
+```
 
 The project is divided in two part, first the core which contains what's essential. Then features, they are extensions of the PCMEditor, adding features. Each new features should be placed in the "feature" folder, unless explicitly decided.  
 

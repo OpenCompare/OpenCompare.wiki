@@ -1,5 +1,6 @@
-PCM Editor (We're working on this page)
+PCM Editor
 ============
+### (We're working on this page)
 
 # Welcome
 
@@ -59,5 +60,10 @@ If you want to help contributing to PCMEditor, it is advisable to know first how
         /embed
         /importexport
       /templates
-
     ```
+
+The project is divided in two part, first the core which contains what's essential. Then features, they are extensions of the PCMEditor, adding features. Each new features should be placed in the "feature" folder, unless explicitly decided.  
+
+### Core
+
+Core contains lot of controllers, in fact there is a main controller, who is acting as an entry point, it's the EditorCtrl. Except for ToolbarCtrl, all are acting like subcontrollers. Because of ui-grid, we can't declare controllers in view, so our only solution is this separation.

@@ -67,3 +67,9 @@ The project is divided in two part, first the core which contains what's essenti
 ### Core
 
 Core contains lot of controllers, in fact there is a main controller, who is acting as an entry point, it's the EditorCtrl. Except for ToolbarCtrl, all are acting like subcontrollers. Because of ui-grid, we can't declare controllers in view, so our only solution is this separation.
+
+### Roadmap
+
+1 - Make an independent project with PCMEditor
+2 - Automate minification in one single file (html templates included)
+3 - Improve feature groups experience 

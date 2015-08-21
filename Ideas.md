@@ -27,3 +27,4 @@
 - Agent Smith: a program to find and integrate matrices in the system :D !
 - Import from wikitext
 - Switch to expanded view
+- Import image pixel by pixel in the matrix (each cell represents a pixel)

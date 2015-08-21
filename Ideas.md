@@ -4,7 +4,7 @@
 - Themes (css customization)
 - export to Markdown
  - http://lorefnon.me/plain-text-table/
-- Chrome/Firefox extension to import a PCM from a web page
+- Chrome/Firefox extension to import a PCM from a web page **DONE**
 - Twitter export (Title, link to opencompare and optional screenshot) **DONE**
 - Import from DBpedia (http://wiki.dbpedia.org/) or wikidata
 - Live collaboration edit

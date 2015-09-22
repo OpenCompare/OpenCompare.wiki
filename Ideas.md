@@ -29,3 +29,4 @@
 - Switch to expanded view
 - Import image pixel by pixel in the matrix (each cell represents a pixel)
 - create view or projection of a matrix (dynamic view)
+- advanced search: categories, tags, more than 50 products, etc.

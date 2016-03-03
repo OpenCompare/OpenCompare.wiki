@@ -2,6 +2,7 @@
 
 The developement of OpenCompare is based on several metamodels, that are described below.
 All the metamodels can be found on [ReMoDD](http://www.cs.colostate.edu/remodd/v1/content/opencompare-case-study).
+All the projects related to OpenCompare and the totality of the source code can be found in the following github organization: https://github.com/OpenCompare
 
 ### MM_PCM
 **Source code:** https://github.com/gbecan/Tools4PCM/tree/master/api/PCMMetamodel/model

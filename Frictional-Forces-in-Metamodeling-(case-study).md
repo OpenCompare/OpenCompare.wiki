@@ -1,4 +1,4 @@
-# The Frictional Forces in Metamodeling: A Case Study
+# Frictional Forces in Metamodeling
 
 The developement of OpenCompare is based on several metamodels, that are described below.
 All the metamodels can be found on [ReMoDD](http://www.cs.colostate.edu/remodd/v1/content/opencompare-case-study).

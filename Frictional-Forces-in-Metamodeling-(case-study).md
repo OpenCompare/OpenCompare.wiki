@@ -9,21 +9,22 @@ All the metamodels can be found on [ReMoDD](http://www.cs.colostate.edu/remodd/v
 
 
 ### Domain metamodel
-**Source code:** https://github.com/gbecan/OpenCompare/tree/master/org.opencompare/model/metamodel/model
+**Source code:** https://github.com/OpenCompare/OpenCompare/tree/master/org.opencompare/model
 ![MM_DM](https://github.com/gbecan/PCM/wiki/figs/metamodels/mm_core_crop.png)
 
 ### MM_wiki
-**Source code:** https://github.com/gbecan/OpenCompare/tree/master/org.opencompare/io-
-wikipedia/src/main/scala/org/opencompare/io/wikipedia/pcm
+**Source code:** https://github.com/OpenCompare/OpenCompare/tree/master/org.opencompare/io-wikipedia/src/main/scala/org/opencompare/io/wikipedia/pcm
 ![MM_wiki](https://github.com/gbecan/PCM/wiki/figs/metamodels/mm_wikipedia.png)
 
 ### MM_editor
-**Source code:** https://github.com/gbecan/OpenCompare/blob/master/org.opencompare/play-app/public/javascripts/controllers/pcm-editor-controller.js
+**Source code:** https://github.com/OpenCompare/editor/tree/master/app/grid
 ![MM_editor](https://github.com/gbecan/PCM/wiki/figs/metamodels/MM_Editor.png)
 
 ### MM_API
 **Source code:** 
-https://github.com/gbecan/OpenCompare/tree/master/org.opencompare/api-java/src/main/java/org/opencompare/api/java
-https://github.com/gbecan/OpenCompare/tree/master/org.opencompare/api-java-impl/src/main/java/org/opencompare/api/java/impl
+
+https://github.com/OpenCompare/OpenCompare/tree/master/org.opencompare/api-java/src/main/java/org/opencompare/api/java
+
+https://github.com/OpenCompare/OpenCompare/tree/master/org.opencompare/api-java-impl/src/main/java/org/opencompare/api/java/impl
 ![MM_API](https://github.com/gbecan/PCM/wiki/figs/metamodels/MM_API.png)
 
